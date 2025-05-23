@@ -10,11 +10,17 @@
 * 포토폴리오 구성
 * 친목
 
-### 역할분담
+### 2. 역할분담
 
 * 후니 : 프론트(리엑트)
 * 호양 : 백엔트(fastapi)
 * 처리 : PM
+
+### 3. 기획서 & API명세서
+
+* 기획서
+
+* API명세서
 
 ## FastAPI Tutorial in Visual Studio Code
 
