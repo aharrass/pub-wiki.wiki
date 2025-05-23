@@ -1,5 +1,21 @@
 # aharrass
 
+* 팀원이라면 아래 내용 편하게 수정해주셔도 됩니다
+
+## 팀프로젝트 체크리스
+
+### 1. 프로젝트 목표
+
+* 스터디
+* 포토폴리오 구성
+* 친목
+
+### 역할분담
+
+* 후니 : 프론트(리엑트)
+* 호양 : 백엔트(fastapi)
+* 처리 : PM
+
 ## FastAPI Tutorial in Visual Studio Code
 
 * [tutorial-fastapi](https://code.visualstudio.com/docs/python/tutorial-fastapi)
@@ -9,6 +25,8 @@
 
 * [bigger_applications](https://github.com/fastapi/fastapi/tree/master/docs_src/bigger_applications)
 
+## React
 
+* [react.dev](https://ko.react.dev/)
 
 
