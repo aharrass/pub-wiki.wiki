@@ -38,3 +38,4 @@
 ## 추천알고리즘
 
 * [URLShortener](https://github.com/DenimMazuki/URLShortener)
+* [URLShortener random table](random_table)
