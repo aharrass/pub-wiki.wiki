@@ -15,7 +15,6 @@ public class IDConverterVer2 {
     private static List<Character> indexToCharTable;
     
     private void initializeIndexToCharTable() {
-        // 0->a, 1->b, ..., 25->z, ..., 52->0, 61->9
         indexToCharTable = new ArrayList<>();
         for (int i = 0; i < 26; ++i) {
             char c = 'a';
