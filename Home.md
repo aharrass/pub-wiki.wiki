@@ -39,6 +39,7 @@
 
 * [URLShortener](https://github.com/DenimMazuki/URLShortener)
 * [URLShortener random table](random_table)
+* [From.chatGPT](from_chatgpt)
 
 ## utils
 
